@@ -1,6 +1,6 @@
 {% set name = "metasmith" %}
-{% set version = "0.26.2" %}
-{% set sha256 = "dec473ce4e0f91cb30c28c705b9fecdbc020d730b0cbd75f355ac6199f7b60fb" %}
+{% set version = "0.26.5" %}
+{% set sha256 = "ec968cdf5042ad6071b402ac26951c5818e031e90e98d489d09a54c0e6204107" %}
 
 package:
   name: {{ name }}
